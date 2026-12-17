@@ -1,0 +1,10 @@
+# PC(Windows) 단독 실행용 패키지 목록 (라즈베리 파이 전용 gpiozero / tensorflow-cpu-aws 제거)
+opencv-python>=4.8.0
+mediapipe>=0.10.9
+numpy>=1.24.0,<2.0.0
+requests>=2.31.0
+paho-mqtt>=1.6.1
+mcpi>=1.2.1
+
+# 기존 감정 모델(my_model.h5) 사용 시 선택 설치 (미설치 시에도 제스처/표정/사물/키보드 폴백 동작)
+# tensorflow>=2.13.0
